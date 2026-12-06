@@ -729,7 +729,7 @@ select {
 }
 
 .cv-genre-card:hover {
-  border-color: #4d6aa3;
+  border-color: #C9A24B;
   transform: translateY(-2px);
 }
 
@@ -746,7 +746,7 @@ select {
 
 .cv-genre-icon {
   font-size: 28px;
-  color: #8fa8d8;
+  color: #DDB963;
   transition: color .2s;
 }
 

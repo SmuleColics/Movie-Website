@@ -88,9 +88,9 @@ function cv_genre_icon($name)
   <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
   <style>
     .genre-btn-modal.selected {
-      background: #607BEC !important;
-      color: #fff !important;
-      border-color: #607BEC !important;
+      background: #C9A24B !important;
+      color: #14110D !important;
+      border-color: #C9A24B !important;
     }
 
     .genre-btn-modal.shake {

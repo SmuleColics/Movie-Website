@@ -144,7 +144,8 @@ a { color: var(--cv-brass-hi); }
   background-color: var(--cv-brass) !important;
   border-color: var(--cv-brass) !important;
 }
-.form-control:focus, .form-select:focus, .signin-inputs:focus {
+body .btn-primary { --bs-btn-focus-shadow-rgb: 201, 162, 75; }
+.form-control:focus, .form-select:focus, .signin-inputs:focus, .form-check-input:focus {
   border-color: var(--cv-brass) !important;
   box-shadow: 0 0 0 .2rem rgba(201, 162, 75, .25) !important;
 }
@@ -218,7 +219,7 @@ body .btn-outline-primary {
   --bs-btn-active-border-color: var(--cv-brass-lo);
   --bs-btn-active-color: #1A140C;
 }
-.text-primary { color: var(--cv-brass-hi) !important; }
+body .text-primary, body .text-info { color: var(--cv-brass-hi) !important; }
 .border-primary { border-color: var(--cv-brass) !important; }
 .bg-primary { background-color: var(--cv-brass) !important; color: #1A140C !important; }
 
