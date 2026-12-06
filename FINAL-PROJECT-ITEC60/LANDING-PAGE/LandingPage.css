@@ -341,7 +341,7 @@ main .lp-section {
   font-weight: 700;
   line-height: 1;
   color: transparent;
-  -webkit-text-stroke: 1px rgba(77, 151, 255, 0.45);
+  -webkit-text-stroke: 1px rgba(201, 162, 75, 0.55);
 }
 
 .lp-step-icon {
